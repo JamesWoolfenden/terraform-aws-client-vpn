@@ -1,0 +1,9 @@
+common_tags = {
+  "createdby" = "terraform"
+module = "terraform-aws-client-vpn" }
+name                           = "examplea"
+vpc_id                         = "vpc-0123456789abcdef0"
+server_certificate_domain      = "vpn.example.com"
+client_root_certificate_domain = "clients.vpn.example.com"
+engineering_group_id           = "engineering"
+shared_services_cidr           = "10.100.0.0/16"
